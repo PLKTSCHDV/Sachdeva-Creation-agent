@@ -1,0 +1,7 @@
+{
+  "name": "Sachdeva Creation Agent",
+  "description": "An AI-powered agent for Sachdeva Creation that transforms unstitched fabric photos into professional fashion lookbooks and videos with Punjabi models.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
